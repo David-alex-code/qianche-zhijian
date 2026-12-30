@@ -99,6 +99,11 @@ install -m 644 "$CODE/deploy/qianche-cert.service" "$CODE/deploy/qianche-cert.ti
 if [ -f /etc/caddy/Caddyfile ] && ! grep -q '由前车之鉴安装脚本生成' /etc/caddy/Caddyfile; then cp /etc/caddy/Caddyfile "/etc/caddy/Caddyfile.bak-$(date +%s)"; fi
 write_caddy() {  # domain：域名，证书由 Caddy 自动管；ip-http：先不加密，用来申请证书；ip-https：IP 证书
   local app='	encode gzip
+	handle /demo.mp4 {
+		root * /var/www/qianche
+		header Cache-Control "public, max-age=3600"
+		file_server
+	}
 	request_body {
 		max_size 25MB
 	}
@@ -121,6 +126,7 @@ write_caddy() {  # domain：域名，证书由 Caddy 自动管；ip-http：先�
   caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile >/dev/null 2>&1 || die "网址配置有误，请检查填写的域名或 IP"
   systemctl reload-or-restart caddy
 }
+mkdir -p /var/www/qianche  # 演示视频放这里：demo.mp4，更新程序时不会动它
 systemctl daemon-reload
 systemctl enable -q qianche caddy
 if [ "$IS_IP" = 0 ]; then

@@ -1,0 +1,11 @@
+.env
+data/raw/
+data/library.jsonl
+data/us_older.jsonl
+data/testset.jsonl
+logs/
+app/data/
+__pycache__/
+app/data-online/
+deploy/.env
+上线包/

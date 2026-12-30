@@ -1,0 +1,14 @@
+# 只放行需要的，其余一律不进镜像（密钥、日志、照片、访客资料都在排除之列）
+*
+!app
+!scripts
+!deploy/requirements.txt
+!data/library.jsonl
+app/data
+app/data-online
+app/static/proto
+app/samples.official.json
+**/__pycache__
+**/test_*.py
+**/eval_evidence.py
+**/eval_chinese.py

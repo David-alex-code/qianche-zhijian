@@ -1,0 +1,1250 @@
+{
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240206": {
+"id": "SR/03031/26",
+"n": 2,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243493": {
+"id": "SR/03287/26",
+"n": 4,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243503": {
+"id": "SR/03294/26",
+"n": 3,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243504": {
+"id": "SR/03294/26",
+"n": 4,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244640": {
+"id": "SR/03341/26",
+"n": 8,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244641": {
+"id": "SR/03341/26",
+"n": 9,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246132": {
+"id": "SR/03457/26",
+"n": 0,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246128": {
+"id": "SR/03508/26",
+"n": 0,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246098": {
+"id": "SR/03513/26",
+"n": 0,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246101": {
+"id": "SR/03513/26",
+"n": 3,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246104": {
+"id": "SR/03513/26",
+"n": 6,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247564": {
+"id": "SR/03615/26",
+"n": 1,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247565": {
+"id": "SR/03615/26",
+"n": 2,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249387": {
+"id": "SR/03742/26",
+"n": 2,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249390": {
+"id": "SR/03742/26",
+"n": 5,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249394": {
+"id": "SR/03742/26",
+"n": 9,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11248272": {
+"id": "SR/03872/26",
+"n": 2,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249029": {
+"id": "SR/03912/26",
+"n": 3,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249030": {
+"id": "SR/03912/26",
+"n": 4,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249031": {
+"id": "SR/03912/26",
+"n": 5,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250255": {
+"id": "SR/03930/26",
+"n": 0,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250258": {
+"id": "SR/03930/26",
+"n": 3,
+"kind": "leak",
+"why": "露出脱落零件/检测工具/标注"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237339": {
+"id": "SR/02771/26",
+"n": 3,
+"kind": "leak",
+"why": "专门对着问题部位拍"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238448": {
+"id": "SR/02908/26",
+"n": 0,
+"kind": "leak",
+"why": "专门对着问题部位拍"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240944": {
+"id": "SR/03108/26",
+"n": 4,
+"kind": "leak",
+"why": "专门对着问题部位拍"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243175": {
+"id": "SR/03317/26",
+"n": 1,
+"kind": "leak",
+"why": "专门对着问题部位拍"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244763": {
+"id": "SR/03436/26",
+"n": 5,
+"kind": "leak",
+"why": "专门对着问题部位拍"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246138": {
+"id": "SR/03473/26",
+"n": 2,
+"kind": "leak",
+"why": "专门对着问题部位拍"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247444": {
+"id": "SR/03608/26",
+"n": 5,
+"kind": "leak",
+"why": "专门对着问题部位拍"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237538": {
+"id": "SR/02825/26",
+"n": 1,
+"kind": "leak",
+"why": "含买家评论"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11233285": {
+"id": "SR/02394/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11233277": {
+"id": "SR/02397/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11233322": {
+"id": "SR/02411/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11233323": {
+"id": "SR/02411/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11233341": {
+"id": "SR/02424/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234165": {
+"id": "SR/02450/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234156": {
+"id": "SR/02462/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234157": {
+"id": "SR/02462/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234041": {
+"id": "SR/02477/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234244": {
+"id": "SR/02484/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234246": {
+"id": "SR/02484/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234106": {
+"id": "SR/02513/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11235104": {
+"id": "SR/02546/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11235255": {
+"id": "SR/02571/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11235111": {
+"id": "SR/02614/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11235357": {
+"id": "SR/02617/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236293": {
+"id": "SR/02621/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236296": {
+"id": "SR/02621/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236439": {
+"id": "SR/02630/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236305": {
+"id": "SR/02632/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236306": {
+"id": "SR/02632/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236185": {
+"id": "SR/02670/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236097": {
+"id": "SR/02679/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236343": {
+"id": "SR/02704/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236344": {
+"id": "SR/02704/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236345": {
+"id": "SR/02704/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236346": {
+"id": "SR/02704/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236530": {
+"id": "SR/02734/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11236396": {
+"id": "SR/02745/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237457": {
+"id": "SR/02805/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237507": {
+"id": "SR/02833/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237508": {
+"id": "SR/02833/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237310": {
+"id": "SR/02836/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237445": {
+"id": "SR/02810/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237446": {
+"id": "SR/02810/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237447": {
+"id": "SR/02810/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237448": {
+"id": "SR/02810/26",
+"n": 5,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237449": {
+"id": "SR/02810/26",
+"n": 6,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237450": {
+"id": "SR/02810/26",
+"n": 7,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237451": {
+"id": "SR/02810/26",
+"n": 8,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238326": {
+"id": "SR/02868/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238305": {
+"id": "SR/02887/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238306": {
+"id": "SR/02887/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238307": {
+"id": "SR/02887/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238236": {
+"id": "SR/02885/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238237": {
+"id": "SR/02885/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238238": {
+"id": "SR/02885/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11239183": {
+"id": "SR/02957/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238498": {
+"id": "SR/02896/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240091": {
+"id": "SR/03058/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11239290": {
+"id": "SR/02984/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240195": {
+"id": "SR/03031/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240167": {
+"id": "SR/03032/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240197": {
+"id": "SR/03032/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240215": {
+"id": "SR/03032/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240117": {
+"id": "SR/03046/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240133": {
+"id": "SR/03046/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240165": {
+"id": "SR/03046/26",
+"n": 6,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240193": {
+"id": "SR/03046/26",
+"n": 7,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240194": {
+"id": "SR/03046/26",
+"n": 8,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240946": {
+"id": "SR/03097/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240947": {
+"id": "SR/03097/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240948": {
+"id": "SR/03097/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240941": {
+"id": "SR/03108/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240976": {
+"id": "SR/03123/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240993": {
+"id": "SR/03133/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240834": {
+"id": "SR/03141/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240835": {
+"id": "SR/03141/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240837": {
+"id": "SR/03141/26",
+"n": 5,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11238449": {
+"id": "SR/02908/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240170": {
+"id": "SR/03020/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240047": {
+"id": "SR/03060/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240178": {
+"id": "SR/03060/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242015": {
+"id": "SR/03186/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242017": {
+"id": "SR/03186/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242018": {
+"id": "SR/03186/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242115": {
+"id": "SR/03196/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242116": {
+"id": "SR/03196/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242117": {
+"id": "SR/03196/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11242128": {
+"id": "SR/03199/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237408": {
+"id": "SR/02786/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11239271": {
+"id": "SR/03019/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11241997": {
+"id": "SR/03185/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243293": {
+"id": "SR/03230/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243352": {
+"id": "SR/03251/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243353": {
+"id": "SR/03251/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243165": {
+"id": "SR/03274/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243500": {
+"id": "SR/03294/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243501": {
+"id": "SR/03294/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243259": {
+"id": "SR/03313/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243391": {
+"id": "SR/03320/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243392": {
+"id": "SR/03320/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243393": {
+"id": "SR/03320/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243394": {
+"id": "SR/03320/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243395": {
+"id": "SR/03320/26",
+"n": 5,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243269": {
+"id": "SR/03231/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243489": {
+"id": "SR/03287/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243490": {
+"id": "SR/03287/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243285": {
+"id": "SR/03333/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243286": {
+"id": "SR/03333/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244627": {
+"id": "SR/03340/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244636": {
+"id": "SR/03341/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244637": {
+"id": "SR/03341/26",
+"n": 5,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244638": {
+"id": "SR/03341/26",
+"n": 6,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244639": {
+"id": "SR/03341/26",
+"n": 7,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244602": {
+"id": "SR/03349/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244604": {
+"id": "SR/03349/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244649": {
+"id": "SR/03363/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244786": {
+"id": "SR/03370/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244787": {
+"id": "SR/03370/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244695": {
+"id": "SR/03390/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244698": {
+"id": "SR/03390/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244849": {
+"id": "SR/03394/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244850": {
+"id": "SR/03394/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244851": {
+"id": "SR/03394/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244853": {
+"id": "SR/03396/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244854": {
+"id": "SR/03396/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244855": {
+"id": "SR/03396/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244760": {
+"id": "SR/03436/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246130": {
+"id": "SR/03508/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246102": {
+"id": "SR/03513/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246106": {
+"id": "SR/03513/26",
+"n": 8,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246071": {
+"id": "SR/03547/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246180": {
+"id": "SR/03480/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246181": {
+"id": "SR/03480/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11246201": {
+"id": "SR/03541/26",
+"n": 6,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247471": {
+"id": "SR/03554/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247533": {
+"id": "SR/03573/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247648": {
+"id": "SR/03583/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247571": {
+"id": "SR/03589/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244796": {
+"id": "SR/03379/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11244797": {
+"id": "SR/03379/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240125": {
+"id": "SR/03022/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240145": {
+"id": "SR/03022/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240186": {
+"id": "SR/03022/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240198": {
+"id": "SR/03022/26",
+"n": 5,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240216": {
+"id": "SR/03022/26",
+"n": 6,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247439": {
+"id": "SR/03608/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247443": {
+"id": "SR/03608/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247445": {
+"id": "SR/03608/26",
+"n": 6,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247566": {
+"id": "SR/03615/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247567": {
+"id": "SR/03615/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247661": {
+"id": "SR/03621/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247408": {
+"id": "SR/03630/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247545": {
+"id": "SR/03632/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247476": {
+"id": "SR/03635/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243180": {
+"id": "SR/03301/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247537": {
+"id": "SR/03578/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240872": {
+"id": "SR/03144/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11240874": {
+"id": "SR/03144/26",
+"n": 6,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249198": {
+"id": "SR/03675/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249199": {
+"id": "SR/03675/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249504": {
+"id": "SR/03678/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249505": {
+"id": "SR/03678/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249529": {
+"id": "SR/03679/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249530": {
+"id": "SR/03679/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249531": {
+"id": "SR/03679/26",
+"n": 5,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249220": {
+"id": "SR/03754/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249552": {
+"id": "SR/03771/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243272": {
+"id": "SR/03275/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249386": {
+"id": "SR/03742/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249389": {
+"id": "SR/03742/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249392": {
+"id": "SR/03742/26",
+"n": 7,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249393": {
+"id": "SR/03742/26",
+"n": 8,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249568": {
+"id": "SR/03763/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249569": {
+"id": "SR/03763/26",
+"n": 4,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249324": {
+"id": "SR/03767/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250349": {
+"id": "SR/03827/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250249": {
+"id": "SR/03830/26",
+"n": 0,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250250": {
+"id": "SR/03830/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250254": {
+"id": "SR/03830/26",
+"n": 5,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250393": {
+"id": "SR/03876/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250257": {
+"id": "SR/03930/26",
+"n": 2,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249027": {
+"id": "SR/03912/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11248958": {
+"id": "SR/03978/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11248960": {
+"id": "SR/03978/26",
+"n": 3,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11248962": {
+"id": "SR/03978/26",
+"n": 5,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+},
+"https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250121": {
+"id": "SR/03898/26",
+"n": 1,
+"kind": "label",
+"why": "只有标签/包装文字/网页，看不清商品"
+}
+}

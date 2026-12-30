@@ -1,0 +1,44 @@
+[
+ {
+  "name": "圣诞树毛绒玩偶",
+  "desc": "圣诞树造型毛绒玩偶，里面是一只白色小熊",
+  "copy": "治愈系圣诞玩偶，100%安全无毒，适合0岁以上宝宝抱睡。",
+  "kind": null,
+  "photos": [
+   "samples/christmas.jpg"
+  ],
+  "skip": [],
+  "en": null,
+  "age": "u3",
+  "market": "",
+  "aim": {
+   "decor": "缝在绿色树身上的红色圆形小饰件"
+  }
+ },
+ {
+  "name": "消防救援车玩具套装",
+  "desc": "五辆小车：两辆云梯消防车、消防车、救护车、警车",
+  "copy": "仿真消防救援车队，绝对安全！全年龄适用，送礼首选。",
+  "kind": null,
+  "photos": [
+   "samples/rescue.jpg"
+  ],
+  "skip": [],
+  "en": null,
+  "age": "",
+  "market": ""
+ },
+ {
+  "name": "轨道积木小火车",
+  "desc": "白色小火车，配拼装轨道和底板",
+  "copy": "百变轨道小火车，材质绝对安全，适合1岁以上宝宝锻炼动手能力。",
+  "kind": null,
+  "photos": [
+   "samples/train.jpg"
+  ],
+  "skip": [],
+  "en": null,
+  "age": "u3",
+  "market": ""
+ }
+]

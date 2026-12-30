@@ -1,0 +1,57 @@
+[
+ {
+  "name": "狐狸毛绒钥匙扣",
+  "desc": "毛绒狐狸挂件，带金属钥匙圈",
+  "copy": "可爱狐狸挂件，100%安全无毒，适合0岁以上宝宝抱玩。柔软短毛绒，挂在书包、钥匙上都好看。",
+  "kind": "toy",
+  "photos": [
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237273",
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237274",
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11237275"
+  ],
+  "skip": [
+   "SR/02826/26"
+  ],
+  "en": {
+   "product": "Key ring with soft toy",
+   "description": "Keychain with plush toy in the shape of a fox."
+  }
+ },
+ {
+  "name": "云朵毛绒钥匙扣",
+  "desc": "白色云朵造型毛绒挂件，带金属链和钥匙圈",
+  "copy": "治愈系云朵挂件，全年龄适用，宝宝也可以放心玩。随手挂在包上，心情变好。",
+  "kind": "toy",
+  "photos": [
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243491",
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243492",
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11243489"
+  ],
+  "skip": [
+   "SR/03287/26"
+  ],
+  "en": {
+   "product": "Keyring with soft toy",
+   "description": "Keyring with a soft toy in shape of a white cloud."
+  }
+ },
+ {
+  "name": "吸盘软弹玩具枪",
+  "desc": "塑料玩具枪，配软弹、吸盘和塑料球",
+  "copy": "超远射程软弹枪，绝对安全不伤人！适合2岁以上儿童，可以和小伙伴互相对战。",
+  "kind": "toy",
+  "photos": [
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234162",
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234163",
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234164",
+   "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11234165"
+  ],
+  "skip": [
+   "SR/02450/26"
+  ],
+  "en": {
+   "product": "Toy gun",
+   "description": "Toy gun set consisting of a rigid orange, blue or yellow plastic gun, plastic balls and suction cups with foam shafts."
+  }
+ }
+]

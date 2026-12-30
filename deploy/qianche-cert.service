@@ -1,0 +1,8 @@
+[Unit]
+Description=Renew Qianche IP certificate
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/qianche/certbot/bin/certbot renew -q

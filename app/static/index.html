@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>前车之鉴</title>
+<link rel="icon" href="/static/icon.svg">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <a class="brand" href="#/">前车之鉴</a>
+    <a href="#/" data-nav="work">预审</a>
+    <a href="#/score" data-nav="score">回测</a>
+    <span class="gap"></span>
+    <button id="sheet" disabled>整改单</button>
+    <button id="new" class="primary">新建</button>
+  </header>
+  <nav class="list" id="list" aria-label="商品"></nav>
+  <main class="view" id="view" tabindex="-1"></main>
+  <footer class="status" id="status"></footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+[Unit]
+Description=Check Qianche IP certificate four times a day
+
+[Timer]
+OnCalendar=*-*-* 03,09,15,21:17:00
+RandomizedDelaySec=20m
+Persistent=true
+
+[Install]
+WantedBy=timers.target
